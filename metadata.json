@@ -1,0 +1,5 @@
+{
+  "name": "GoodTaste",
+  "description": "A modern, minimalist recipe library allowing users to create, edit, import, and share their culinary collections.",
+  "requestFramePermissions": []
+}
